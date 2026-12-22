@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "author": "Gangai Gowsic.P",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega", "top": 125.4, "left": 15.6, "attrs": {} },
+    { "type": "wokwi-logic-analyzer", "id": "logic1", "top": 29.15, "left": 355.2, "attrs": {} }
+  ],
+  "connections": [ [ "logic1:GND", "mega:GND.1", "black", [ "h0" ] ] ],
+  "dependencies": {}
+}
